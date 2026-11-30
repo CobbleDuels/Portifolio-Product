@@ -49,7 +49,7 @@ export const home = {
         "category": "MOBILE · EVOLUÇÃO",
         "title": "App do Atleta",
         "subtitle": "Compra unificada e evolução da experiência",
-        "description": "Canal que passou de R$ 200 milhões em vendas em 2026: todas as corridas à venda no app, nota de 3,1 para 4,5 nas lojas e mais que o dobro de atletas mantendo o app depois da prova. Novo app lançado em quatro meses.",
+        "description": "Canal que passou de R$ 200 milhões em vendas em 2026: todas as corridas à venda no app, nota de 3,1 para 4,5 nas lojas e mais que o dobro de atletas mantendo o app depois da prova. Novo app lançado em quatro meses, com push e deep links (inclusive adiados), funil no PostHog e releases via TestFlight, Play Console e Expo Updates.",
         "color": "blue"
       },
       {
@@ -137,7 +137,7 @@ export const home = {
         "category": "MOBILE · EVOLUTION",
         "title": "Athlete App",
         "subtitle": "Unified purchases and an evolving experience",
-        "description": "A channel that passed R$200 million in sales in 2026: every race on sale in the app, store ratings up from 3.1 to 4.5 and more than twice as many athletes keeping the app after their race. New app shipped in four months.",
+        "description": "A channel that passed R$200 million in sales in 2026: every race on sale in the app, store ratings up from 3.1 to 4.5 and more than twice as many athletes keeping the app after their race. New app shipped in four months, with push and deep links (including deferred), PostHog funnels and releases through TestFlight, Play Console and Expo Updates.",
         "color": "blue"
       },
       {
@@ -225,7 +225,7 @@ export const home = {
         "category": "MOBILE · EVOLUCIÓN",
         "title": "App del Atleta",
         "subtitle": "Compra unificada y evolución de la experiencia",
-        "description": "Canal que superó los R$ 200 millones en ventas en 2026: todas las carreras a la venta en la app, valoración de 3,1 a 4,5 en las tiendas y más del doble de deportistas conservando la app tras la carrera. Nueva app lanzada en cuatro meses.",
+        "description": "Canal que superó los R$ 200 millones en ventas en 2026: todas las carreras a la venta en la app, valoración de 3,1 a 4,5 en las tiendas y más del doble de deportistas conservando la app tras la carrera. Nueva app lanzada en cuatro meses, con push y deep links (incluso diferidos), embudos en PostHog y releases con TestFlight, Play Console y Expo Updates.",
         "color": "blue"
       },
       {

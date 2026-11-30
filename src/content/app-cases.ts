@@ -344,7 +344,7 @@ export const checkInCase = {
 export const athleteCase = {
   "pt": {
     "metaTitle": "App do Atleta — Yago Jesus",
-    "metaDescription": "Como ampliamos a oferta de inscrições no app e acompanhamos o retorno dos atletas após o lançamento.",
+    "metaDescription": "Como ampliamos a oferta de inscrições no app, engajamos os atletas com push e deep links e acompanhamos conversão, qualidade e releases após o lançamento.",
     "eyebrow": "03 / APP DO ATLETA · MOBILE",
     "title": "Unificar a compra.\nAmpliar a experiência.",
     "introduction": "Aproximadamente três em cada dez eventos ficavam fora do app, às vezes mais, conforme o calendário de cada organizador. Uma prova em dupla, por exemplo, podia ser vendida no site, mas o app não comportava essa modalidade. Negociei com o CTO reaproveitar o checkout web e, em quatro meses, passamos a oferecer essas inscrições também no app. O app antigo já vendia; o novo, lançado em maio de 2026, melhorou a experiência de um canal que passou de R$ 200 milhões em vendas no ano.",
@@ -376,6 +376,63 @@ export const athleteCase = {
           {
             "title": "4 meses",
             "text": "Da conversa inicial à publicação do aplicativo nas lojas."
+          }
+        ]
+      },
+      {
+        "eyebrow": "ENGAJAMENTO E ATRIBUIÇÃO",
+        "title": "Levar o atleta direto à corrida.\nSaber de onde ele veio.",
+        "text": "Com o app no ar, o desafio passou a ser trazer o atleta de volta no momento certo e medir o que funcionava. Disparávamos promoções por push e mensagens in-app com o OneSignal, sempre com deep links que abriam a corrida ou a oferta certa, sem passar pela tela inicial. Para quem ainda não tinha o app, usamos deep links adiados com Firebase: a pessoa clicava, ia para a loja, instalava e já abria na corrida do link. Cada campanha carregava parâmetros de origem na URL, lidos com o Google Tag Manager, e assim conseguíamos ver internamente de qual canal ou campanha cada compra tinha vindo.",
+        "items": [
+          {
+            "title": "Push e in-app",
+            "text": "Promoções e avisos disparados pelo OneSignal, segmentados para o momento da compra."
+          },
+          {
+            "title": "Deep links e deep links adiados",
+            "text": "Links que abriam a corrida certa, inclusive depois da instalação, via Firebase."
+          },
+          {
+            "title": "Atribuição de campanhas",
+            "text": "Parâmetros de origem na URL e Google Tag Manager para saber de onde veio cada compra."
+          }
+        ]
+      },
+      {
+        "eyebrow": "DADOS NO APP",
+        "title": "Assistir à jornada de compra.\nEncontrar o erro antes da reclamação.",
+        "text": "Usávamos o PostHog dentro do app para acompanhar a jornada de compra de ponta a ponta. Os eventos estratégicos, como compra concluída e erro na compra, montavam o funil e mostravam onde o atleta desistia. As gravações de sessão e os cliques sem resposta revelavam erros de navegação que não apareciam em nenhum relatório. Cruzando isso com as avaliações da App Store e do Google Play, eu transformava os achados em correções priorizadas no backlog.",
+        "items": [
+          {
+            "title": "Eventos estratégicos",
+            "text": "Compra concluída e erro na compra como base do funil de conversão do app."
+          },
+          {
+            "title": "Gravações de sessão",
+            "text": "Jornadas reais assistidas para entender onde e por que o atleta travava."
+          },
+          {
+            "title": "Qualidade percebida",
+            "text": "Cliques sem resposta e avaliações das lojas viravam itens priorizados."
+          }
+        ]
+      },
+      {
+        "eyebrow": "RELEASES E ESTABILIDADE",
+        "title": "Entregas previsíveis.\nCorreção sem esperar a loja.",
+        "text": "Eu acompanhava o ciclo de publicação junto com a engenharia. As versões passavam pelo TestFlight e pelo Google Play Console, e eu conferia as correções e os testes nos ambientes antes de liberar para os atletas. Para correções e ajustes que não exigiam nova versão nas lojas, usávamos o Expo Updates e publicávamos a atualização direto no app, sem esperar a revisão da Apple ou do Google. Esse processo deixou as entregas estáveis e previsíveis, com falhas abaixo de 0,1% no Android.",
+        "items": [
+          {
+            "title": "TestFlight e Play Console",
+            "text": "Versões testadas antes da publicação nas lojas."
+          },
+          {
+            "title": "Homologação nos ambientes",
+            "text": "Conferência das correções e dos testes antes de liberar."
+          },
+          {
+            "title": "Expo Updates",
+            "text": "Atualizações e correções publicadas sem gerar nova versão nas lojas."
           }
         ]
       },
@@ -449,7 +506,7 @@ export const athleteCase = {
   },
   "en": {
     "metaTitle": "Athlete App — Yago Jesus",
-    "metaDescription": "How we expanded access to event registrations in the app and tracked athlete retention after launch.",
+    "metaDescription": "How we expanded access to event registrations in the app, engaged athletes with push and deep links, and tracked conversion, quality and releases after launch.",
     "eyebrow": "03 / ATHLETE APP · MOBILE",
     "title": "Unify purchasing.\nExpand the experience.",
     "introduction": "Roughly three in ten events were unavailable in the app, sometimes more depending on each organizer’s calendar. For example, athletes could register as a pair on the website, but the app did not support that category. I agreed with the CTO to reuse web checkout. Within four months, athletes could buy those entries in the app too. The old app already sold; the new one, launched in May 2026, improved the experience of a channel that passed R$200 million in sales that year.",
@@ -481,6 +538,63 @@ export const athleteCase = {
           {
             "title": "4 months",
             "text": "From the initial discussion to publication in app stores."
+          }
+        ]
+      },
+      {
+        "eyebrow": "ENGAGEMENT AND ATTRIBUTION",
+        "title": "Take the athlete straight to the race.\nKnow where they came from.",
+        "text": "Once the app was live, the challenge became bringing athletes back at the right moment and measuring what worked. We sent promotions through push and in-app messages with OneSignal, always with deep links that opened the right race or offer instead of the home screen. For people who did not have the app yet, we used deferred deep links with Firebase: they clicked, went to the store, installed, and the app opened on the race from the link. Every campaign carried source parameters in the URL, read through Google Tag Manager, so we could see internally which channel or campaign each purchase came from.",
+        "items": [
+          {
+            "title": "Push and in-app",
+            "text": "Promotions and notices sent through OneSignal, timed to the purchase moment."
+          },
+          {
+            "title": "Deep links and deferred deep links",
+            "text": "Links that opened the right race, even after install, via Firebase."
+          },
+          {
+            "title": "Campaign attribution",
+            "text": "URL source parameters and Google Tag Manager to know where each purchase came from."
+          }
+        ]
+      },
+      {
+        "eyebrow": "IN-APP DATA",
+        "title": "Watch the purchase journey.\nFind the error before the complaint.",
+        "text": "We used PostHog inside the app to follow the purchase journey end to end. Strategic events, such as purchase completed and purchase error, built the funnel and showed where athletes dropped off. Session recordings and dead clicks revealed navigation errors that no report showed. Cross-checking this with App Store and Google Play reviews, I turned the findings into prioritized fixes in the backlog.",
+        "items": [
+          {
+            "title": "Strategic events",
+            "text": "Purchase completed and purchase error as the base of the app conversion funnel."
+          },
+          {
+            "title": "Session recordings",
+            "text": "Real journeys reviewed to understand where and why athletes got stuck."
+          },
+          {
+            "title": "Perceived quality",
+            "text": "Dead clicks and store reviews became prioritized items."
+          }
+        ]
+      },
+      {
+        "eyebrow": "RELEASES AND STABILITY",
+        "title": "Predictable releases.\nFixes without waiting for the store.",
+        "text": "I followed the release cycle together with engineering. Builds went through TestFlight and Google Play Console, and I checked fixes and tests in each environment before releasing to athletes. For fixes and adjustments that did not need a new store version, we used Expo Updates and pushed the update straight to the app, without waiting for Apple or Google review. This process kept releases stable and predictable, with crashes below 0.1% on Android.",
+        "items": [
+          {
+            "title": "TestFlight and Play Console",
+            "text": "Builds tested before store release."
+          },
+          {
+            "title": "Environment validation",
+            "text": "Fixes and tests checked before release."
+          },
+          {
+            "title": "Expo Updates",
+            "text": "Updates and fixes shipped without a new store version."
           }
         ]
       },
@@ -554,7 +668,7 @@ export const athleteCase = {
   },
   "es": {
     "metaTitle": "App del Atleta — Yago Jesus",
-    "metaDescription": "Cómo ampliamos la oferta de inscripciones en la app y medimos el retorno de los deportistas después del lanzamiento.",
+    "metaDescription": "Cómo ampliamos la oferta de inscripciones en la app, atrajimos a los deportistas con push y deep links y medimos conversión, calidad y releases después del lanzamiento.",
     "eyebrow": "03 / APP DEL ATLETA · MOBILE",
     "title": "Unificar la compra.\nAmpliar la experiencia.",
     "introduction": "Aproximadamente tres de cada diez eventos quedaban fuera de la app, a veces más según el calendario de cada organizador. Por ejemplo, las parejas podían inscribirse en la web, pero la app no admitía esa modalidad. Acordé con el CTO reutilizar el proceso de compra web. En cuatro meses, esas inscripciones también estaban disponibles en la app. La app anterior ya vendía; la nueva, lanzada en mayo de 2026, mejoró la experiencia de un canal que superó los R$ 200 millones en ventas ese año.",
@@ -586,6 +700,63 @@ export const athleteCase = {
           {
             "title": "4 meses",
             "text": "Desde la conversación inicial hasta la publicación en las tiendas."
+          }
+        ]
+      },
+      {
+        "eyebrow": "ENGAGEMENT Y ATRIBUCIÓN",
+        "title": "Llevar al deportista directo a la carrera.\nSaber de dónde vino.",
+        "text": "Con la app en producción, el desafío pasó a ser traer de vuelta al deportista en el momento justo y medir qué funcionaba. Enviábamos promociones por push y mensajes in-app con OneSignal, siempre con deep links que abrían la carrera u oferta correcta, sin pasar por la pantalla inicial. Para quien todavía no tenía la app, usamos deep links diferidos con Firebase: la persona hacía clic, iba a la tienda, instalaba y la app ya abría en la carrera del enlace. Cada campaña llevaba parámetros de origen en la URL, leídos con Google Tag Manager, y así veíamos internamente de qué canal o campaña venía cada compra.",
+        "items": [
+          {
+            "title": "Push e in-app",
+            "text": "Promociones y avisos enviados con OneSignal, en el momento de compra."
+          },
+          {
+            "title": "Deep links y deep links diferidos",
+            "text": "Enlaces que abrían la carrera correcta, incluso después de instalar, con Firebase."
+          },
+          {
+            "title": "Atribución de campañas",
+            "text": "Parámetros de origen en la URL y Google Tag Manager para saber de dónde venía cada compra."
+          }
+        ]
+      },
+      {
+        "eyebrow": "DATOS EN LA APP",
+        "title": "Observar el recorrido de compra.\nEncontrar el error antes del reclamo.",
+        "text": "Usábamos PostHog dentro de la app para seguir el recorrido de compra de punta a punta. Los eventos estratégicos, como compra completada y error en la compra, armaban el embudo y mostraban dónde abandonaba el deportista. Las grabaciones de sesión y los clics sin respuesta revelaban errores de navegación que no aparecían en ningún informe. Cruzando eso con las reseñas de App Store y Google Play, convertía los hallazgos en correcciones priorizadas en el backlog.",
+        "items": [
+          {
+            "title": "Eventos estratégicos",
+            "text": "Compra completada y error en la compra como base del embudo de conversión."
+          },
+          {
+            "title": "Grabaciones de sesión",
+            "text": "Recorridos reales observados para entender dónde y por qué se trababa el deportista."
+          },
+          {
+            "title": "Calidad percibida",
+            "text": "Clics sin respuesta y reseñas de las tiendas se volvían ítems priorizados."
+          }
+        ]
+      },
+      {
+        "eyebrow": "RELEASES Y ESTABILIDAD",
+        "title": "Entregas previsibles.\nCorrecciones sin esperar a la tienda.",
+        "text": "Acompañaba el ciclo de publicación junto con ingeniería. Las versiones pasaban por TestFlight y Google Play Console, y yo verificaba las correcciones y las pruebas en cada ambiente antes de liberarlas. Para correcciones que no exigían nueva versión en las tiendas, usábamos Expo Updates y publicábamos la actualización directo en la app, sin esperar la revisión de Apple o Google. Así las entregas fueron estables y previsibles, con fallas por debajo del 0,1% en Android.",
+        "items": [
+          {
+            "title": "TestFlight y Play Console",
+            "text": "Versiones probadas antes de publicar en las tiendas."
+          },
+          {
+            "title": "Validación en ambientes",
+            "text": "Correcciones y pruebas verificadas antes de liberar."
+          },
+          {
+            "title": "Expo Updates",
+            "text": "Actualizaciones y correcciones sin nueva versión en las tiendas."
           }
         ]
       },
