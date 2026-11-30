@@ -7,7 +7,7 @@ export const migrationCase = {
     "back": "Todos os projetos",
     "eyebrow": "01 / TICKET SPORTS → INGRESSE",
     "title": "Migrar a plataforma.\nPreservar a operação.",
-    "introduction": "Conduzi a etapa inicial da migração da Ticket Sports para a Ingresse junto a uma equipe de 4 desenvolvedores, conectando o conhecimento do legado às necessidades do cliente. O trabalho começou no início de 2026; a primeira versão entrou em produção em outubro, na operação da São Silvestre.",
+    "introduction": "Conduzi a etapa inicial da migração da Ticket Sports para a Ingresse junto a uma equipe de 4 desenvolvedores, conectando o conhecimento do legado às necessidades do cliente. O trabalho começou no início de 2026; a primeira versão entrou em produção em outubro, na operação da São Silvestre. Ao longo da migração, também coordenei o time de PMs: acompanhava o progresso, validava as entregas e conduzia 1:1s.",
     "status": "Primeira versão em produção · Migração em andamento",
     "capture": {
       "alt": "Página da São Silvestre 101 na Ingresse, com a marca Ticket Sports by Ingresse, informações do evento e acesso às inscrições.",
@@ -123,7 +123,7 @@ export const migrationCase = {
     "back": "All projects",
     "eyebrow": "01 / TICKET SPORTS → INGRESSE",
     "title": "Migrate the platform.\nPreserve operations.",
-    "introduction": "I led the initial stage of the Ticket Sports to Ingresse migration with a team of 4 developers, connecting legacy knowledge with client needs. Work started in early 2026; the first version went live in October during the São Silvestre operation.",
+    "introduction": "I led the initial stage of the Ticket Sports to Ingresse migration with a team of 4 developers, connecting legacy knowledge with client needs. Work started in early 2026; the first version went live in October during the São Silvestre operation. Throughout the migration, I also coordinated the PM team: tracking progress, validating deliveries and running 1:1s.",
     "status": "First version live · Migration in progress",
     "capture": {
       "alt": "São Silvestre 101 page on Ingresse, featuring the Ticket Sports by Ingresse brand, event information and registration access.",
@@ -239,7 +239,7 @@ export const migrationCase = {
     "back": "Todos los proyectos",
     "eyebrow": "01 / TICKET SPORTS → INGRESSE",
     "title": "Migrar la plataforma.\nPreservar la operación.",
-    "introduction": "Lideré la etapa inicial de la migración de Ticket Sports a Ingresse con un equipo de 4 desarrolladores, conectando el conocimiento del sistema anterior con las necesidades del cliente. El trabajo comenzó a principios de 2026; la primera versión salió a producción en octubre, en la operación de São Silvestre.",
+    "introduction": "Lideré la etapa inicial de la migración de Ticket Sports a Ingresse con un equipo de 4 desarrolladores, conectando el conocimiento del sistema anterior con las necesidades del cliente. El trabajo comenzó a principios de 2026; la primera versión salió a producción en octubre, en la operación de São Silvestre. Durante la migración también coordiné al equipo de PMs: seguía el avance, validaba las entregas y hacía 1:1s.",
     "status": "Primera versión en producción · Migración en curso",
     "capture": {
       "alt": "Página de la São Silvestre 101 en Ingresse, con la marca Ticket Sports by Ingresse, información del evento y acceso a las inscripciones.",

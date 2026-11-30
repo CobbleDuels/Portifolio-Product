@@ -8,7 +8,7 @@ export function isLanguage(value: string): value is Language {
 export const home = {
   "pt": {
     "metaTitle": "Yago Jesus — Product Manager",
-    "metaDescription": "Portfólio de Yago Jesus, Product Manager. Cases de marketplace, checkout e apps na Ticket Sports, com decisões de produto e resultados medidos.",
+    "metaDescription": "Portfólio de Yago Jesus, Product Manager e Product Builder. Cases da Ticket Sports (2 mi+ atletas, 1.000+ organizadores, SaaS B2B): marketplace, checkout e apps, com decisões de produto e resultados medidos.",
     "skip": "Pular para o conteúdo",
     "navigation": "Navegação principal",
     "language": "Selecionar idioma",
@@ -18,13 +18,13 @@ export const home = {
     "contactEyebrow": "03 / CONTATO",
     "contactTitle": "Disponível para oportunidades em Produto",
     "contactText": "Busco posições de Product Manager ou Product Owner pleno, com interesse em marketplaces, produtos mobile e IA aplicada a produto.",
-    "eyebrow": "PRODUCT MANAGER · BACKGROUND EM DESENVOLVIMENTO",
+    "eyebrow": "PRODUCT MANAGER · PRODUCT BUILDER · BACKGROUND EM DESENVOLVIMENTO",
     "headline": [
       "Marketplaces.",
       "Apps.",
       "Produto e código."
     ],
-    "introduction": "Sou Yago Jesus, Product Manager e ex-desenvolvedor full stack (C#/.NET). Uso essa base para negociar escopo com Engenharia, avaliar riscos técnicos e propor soluções com IA. Na Ticket Sports, cuidei da compra de inscrições pelos atletas e das ferramentas que os organizadores usam para vender e operar eventos.",
+    "introduction": "Sou Yago Jesus, Product Manager e Product Builder com background em desenvolvimento full stack (C#/.NET). Na Ticket Sports, referência em inscrições para corridas no Brasil, cuidei da compra de 2 milhões+ de atletas (B2C) e das ferramentas de 1.000+ organizadores (SaaS B2B). Uso a base técnica para negociar escopo com Engenharia, avaliar riscos e propor soluções com IA.",
     "primaryCta": "Conheça os projetos",
     "secondaryCta": "Sobre minha trajetória",
     "casesEyebrow": "01 / PROJETOS SELECIONADOS",
@@ -35,35 +35,35 @@ export const home = {
         "category": "PLATAFORMA · ESCALA",
         "title": "Ticket Sports → Ingresse",
         "subtitle": "Migração e São Silvestre",
-        "description": "Na migração para a Ingresse, alinhei com o cliente a venda para grupos pedida perto da abertura. Mais de 10 mil grupos e assessorias compraram pelo módulo, cerca de R$ 10 milhões, e o contrato da São Silvestre foi preservado.",
+        "description": "Contrato da maior corrida do país (R$ 40 milhões em GMV) preservado na migração: mais de 10 mil grupos e assessorias compraram pelo módulo que entreguei, cerca de R$ 10 milhões. Também coordenei o time de PMs na migração para a Ingresse.",
         "color": "orange"
       },
       {
         "category": "OPERAÇÃO · EXPERIÊNCIA",
         "title": "App de Check-in",
         "subtitle": "Entrega de kits, mesmo sem internet",
-        "description": "Um cliente com cerca de 50 eventos e R$ 20 milhões por ano avaliava ir para um concorrente. Com a retirada de kits pelo celular, mesmo sem internet, a fila caiu de 50 para 20–30 minutos e ele renovou por três anos, com exclusividade.",
+        "description": "Cliente de R$ 20 milhões por ano renovou por três anos, com exclusividade, e a fila caiu de 50 para 20–30 minutos. Ele avaliava um concorrente; a solução foi a retirada de kits pelo celular, mesmo sem internet.",
         "color": "green"
       },
       {
         "category": "MOBILE · EVOLUÇÃO",
         "title": "App do Atleta",
         "subtitle": "Compra unificada e evolução da experiência",
-        "description": "O app antigo vendia, mas a experiência era ruim. Em quatro meses lançamos o novo: todas as corridas à venda no app, nota de 3,1 para 4,5 nas lojas e mais que o dobro de atletas mantendo o app depois da prova, num canal que passou de R$ 200 milhões em vendas em 2026.",
+        "description": "Canal que passou de R$ 200 milhões em vendas em 2026: todas as corridas à venda no app, nota de 3,1 para 4,5 nas lojas e mais que o dobro de atletas mantendo o app depois da prova. Novo app lançado em quatro meses.",
         "color": "blue"
       },
       {
         "category": "WEB · EXPERIÊNCIA E DADOS",
         "title": "Evolução do site legado",
         "subtitle": "Experiência e jornada mensurável",
-        "description": "Com a nova busca e os filtros, cresceu 12%, em termos relativos, a parcela de visitantes que explorava uma página de evento por mais de três minutos. A confirmação do pagamento era acompanhada à parte.",
+        "description": "+12% (relativo) de visitantes explorando uma página de evento por mais de três minutos, com a nova busca e os filtros. A confirmação do pagamento era acompanhada à parte.",
         "color": "blue"
       },
       {
         "category": "DADOS · NEGÓCIO",
         "title": "Indicadores para áreas de negócio",
         "subtitle": "Painéis atualizados todos os dias",
-        "description": "Os pedidos de relatórios ao time técnico caíram cerca de 90%. Comercial e Atendimento passaram a consultar GMV e vendas por evento para preparar negociações e investigar variações.",
+        "description": "−90% nos pedidos de relatório ao time técnico. Comercial e Atendimento passaram a consultar GMV e vendas por evento para preparar negociações e investigar variações.",
         "color": "green"
       }
     ],
@@ -96,7 +96,7 @@ export const home = {
   },
   "en": {
     "metaTitle": "Yago Jesus — Product Manager",
-    "metaDescription": "Yago Jesus’s product portfolio. Marketplace, checkout and mobile app case studies from Ticket Sports, with product decisions and measured outcomes.",
+    "metaDescription": "Yago Jesus’s product portfolio, Product Manager and Product Builder. Ticket Sports case studies (2M+ athletes, 1,000+ organizers, B2B SaaS): marketplace, checkout and mobile apps, with product decisions and measured outcomes.",
     "skip": "Skip to content",
     "navigation": "Main navigation",
     "language": "Select language",
@@ -106,13 +106,13 @@ export const home = {
     "contactEyebrow": "03 / CONTACT",
     "contactTitle": "Open to product roles",
     "contactText": "I’m looking for mid-level Product Manager or Product Owner roles, particularly in marketplaces, mobile products and applied AI.",
-    "eyebrow": "PRODUCT MANAGER · DEVELOPMENT BACKGROUND",
+    "eyebrow": "PRODUCT MANAGER · PRODUCT BUILDER · DEVELOPMENT BACKGROUND",
     "headline": [
       "Marketplaces.",
       "Mobile apps.",
       "Product and code."
     ],
-    "introduction": "I’m Yago Jesus, a Product Manager and former full stack developer (C#/.NET). I use that background to negotiate scope with Engineering, assess technical risk and propose AI-based solutions. At Ticket Sports, I worked on race registration for athletes and the tools organizers use to sell entries and run events.",
+    "introduction": "I’m Yago Jesus, a Product Manager and Product Builder with a full stack development background (C#/.NET). At Ticket Sports, a reference in race registration in Brazil, I owned the purchase flow for 2M+ athletes (B2C) and the tools used by 1,000+ organizers (B2B SaaS). I use my technical background to negotiate scope with Engineering, assess risk and propose AI-based solutions.",
     "primaryCta": "Discover the projects",
     "secondaryCta": "About my journey",
     "casesEyebrow": "01 / SELECTED PROJECTS",
@@ -123,35 +123,35 @@ export const home = {
         "category": "PLATFORM · SCALE",
         "title": "Ticket Sports → Ingresse",
         "subtitle": "Migration and São Silvestre",
-        "description": "During the migration to Ingresse, I agreed with the client on group sales requested close to launch. More than 10,000 running groups and teams bought through the module, about R$10 million, and the São Silvestre contract was kept.",
+        "description": "Contract for Brazil’s largest race (R$40 million in GMV) kept through the migration: more than 10,000 running groups and teams bought through the module I delivered, about R$10 million. I also coordinated the PM team during the migration to Ingresse.",
         "color": "orange"
       },
       {
         "category": "OPERATIONS · EXPERIENCE",
         "title": "Check-in App",
         "subtitle": "Kit pickup, even offline",
-        "description": "A client with about 50 events and R$20 million a year was considering a competitor. With mobile kit pickup that works offline, lines dropped from 50 to 20–30 minutes, and he renewed for three years with exclusivity.",
+        "description": "A R$20 million-a-year client renewed for three years with exclusivity, and lines dropped from 50 to 20–30 minutes. He was considering a competitor; the answer was mobile kit pickup that works offline.",
         "color": "green"
       },
       {
         "category": "MOBILE · EVOLUTION",
         "title": "Athlete App",
         "subtitle": "Unified purchases and an evolving experience",
-        "description": "The old app sold, but the experience was poor. In four months we launched the new one: every race on sale in the app, store ratings up from 3.1 to 4.5 and more than twice as many athletes keeping the app after their race, in a channel that passed R$200 million in sales in 2026.",
+        "description": "A channel that passed R$200 million in sales in 2026: every race on sale in the app, store ratings up from 3.1 to 4.5 and more than twice as many athletes keeping the app after their race. New app shipped in four months.",
         "color": "blue"
       },
       {
         "category": "WEB · EXPERIENCE AND DATA",
         "title": "Improving the legacy website",
         "subtitle": "Experience and a measurable journey",
-        "description": "Following changes to search and filters, the share of visitors spending over three minutes on an event page rose 12% relative to prior years. We tracked payment confirmation separately.",
+        "description": "+12% (relative) visitors spending over three minutes on an event page, after changes to search and filters. We tracked payment confirmation separately.",
         "color": "blue"
       },
       {
         "category": "DATA · BUSINESS",
         "title": "Business intelligence",
         "subtitle": "Dashboards refreshed daily",
-        "description": "Report requests to the technical team fell by about 90%. Sales and Customer Success could consult GMV and event sales to prepare negotiations and investigate changes.",
+        "description": "−90% report requests to the technical team. Sales and Customer Success could consult GMV and event sales to prepare negotiations and investigate changes.",
         "color": "green"
       }
     ],
@@ -184,7 +184,7 @@ export const home = {
   },
   "es": {
     "metaTitle": "Yago Jesus — Product Manager",
-    "metaDescription": "Portafolio de Yago Jesus, Product Manager. Casos de marketplace, checkout y aplicaciones móviles en Ticket Sports, con decisiones y resultados medidos.",
+    "metaDescription": "Portafolio de Yago Jesus, Product Manager y Product Builder. Casos de Ticket Sports (2 M+ deportistas, 1.000+ organizadores, SaaS B2B): marketplace, checkout y apps móviles, con decisiones y resultados medidos.",
     "skip": "Saltar al contenido",
     "navigation": "Navegación principal",
     "language": "Seleccionar idioma",
@@ -194,13 +194,13 @@ export const home = {
     "contactEyebrow": "03 / CONTACTO",
     "contactTitle": "Disponible para oportunidades en producto",
     "contactText": "Busco puestos de Product Manager o Product Owner de nivel intermedio, especialmente en marketplaces, productos móviles e IA aplicada al producto.",
-    "eyebrow": "PRODUCT MANAGER · EXPERIENCIA EN DESARROLLO",
+    "eyebrow": "PRODUCT MANAGER · PRODUCT BUILDER · EXPERIENCIA EN DESARROLLO",
     "headline": [
       "Marketplaces.",
       "Apps móviles.",
       "Producto y código."
     ],
-    "introduction": "Soy Yago Jesus, Product Manager y exdesarrollador full stack (C#/.NET). Uso esa base para negociar el alcance con Ingeniería, evaluar riesgos técnicos y proponer soluciones con IA. En Ticket Sports trabajé en las inscripciones de los deportistas y en las herramientas que usan los organizadores para vender inscripciones y gestionar eventos.",
+    "introduction": "Soy Yago Jesus, Product Manager y Product Builder con experiencia en desarrollo full stack (C#/.NET). En Ticket Sports, referente en inscripciones para carreras en Brasil, me encargué de la compra de más de 2 millones de deportistas (B2C) y de las herramientas de más de 1.000 organizadores (SaaS B2B). Uso esa base técnica para negociar el alcance con Ingeniería, evaluar riesgos y proponer soluciones con IA.",
     "primaryCta": "Conoce los proyectos",
     "secondaryCta": "Sobre mi trayectoria",
     "casesEyebrow": "01 / PROYECTOS SELECCIONADOS",
@@ -211,35 +211,35 @@ export const home = {
         "category": "PLATAFORMA · ESCALA",
         "title": "Ticket Sports → Ingresse",
         "subtitle": "Migración y São Silvestre",
-        "description": "En la migración a Ingresse, acordé con el cliente la venta para grupos solicitada cerca de la apertura. Más de 10.000 grupos y equipos compraron por el módulo, unos R$ 10 millones, y el contrato de la São Silvestre se mantuvo.",
+        "description": "Contrato de la mayor carrera del país (R$ 40 millones en GMV) mantenido en la migración: más de 10.000 grupos y equipos compraron por el módulo que entregué, unos R$ 10 millones. También coordiné al equipo de PMs en la migración a Ingresse.",
         "color": "orange"
       },
       {
         "category": "OPERACIONES · EXPERIENCIA",
         "title": "App de Check-in",
         "subtitle": "Entrega de kits, incluso sin conexión",
-        "description": "Un cliente con unos 50 eventos y R$ 20 millones al año evaluaba irse a un competidor. Con la entrega de kits desde el móvil, incluso sin conexión, la fila bajó de 50 a 20–30 minutos y renovó por tres años, con exclusividad.",
+        "description": "Cliente de R$ 20 millones al año renovó por tres años, con exclusividad, y la fila bajó de 50 a 20–30 minutos. Evaluaba un competidor; la solución fue la entrega de kits desde el móvil, incluso sin conexión.",
         "color": "green"
       },
       {
         "category": "MOBILE · EVOLUCIÓN",
         "title": "App del Atleta",
         "subtitle": "Compra unificada y evolución de la experiencia",
-        "description": "La app anterior vendía, pero la experiencia era mala. En cuatro meses lanzamos la nueva: todas las carreras a la venta en la app, valoración de 3,1 a 4,5 en las tiendas y más del doble de deportistas conservando la app tras la carrera, en un canal que superó los R$ 200 millones en ventas en 2026.",
+        "description": "Canal que superó los R$ 200 millones en ventas en 2026: todas las carreras a la venta en la app, valoración de 3,1 a 4,5 en las tiendas y más del doble de deportistas conservando la app tras la carrera. Nueva app lanzada en cuatro meses.",
         "color": "blue"
       },
       {
         "category": "WEB · EXPERIENCIA Y DATOS",
         "title": "Evolución del sitio legado",
         "subtitle": "Experiencia y recorrido medible",
-        "description": "Tras renovar la búsqueda y los filtros, la proporción de visitantes que pasaban más de tres minutos en una página de evento creció un 12 % relativo frente a años anteriores. Medíamos por separado la confirmación del pago.",
+        "description": "+12 % (relativo) de visitantes que pasan más de tres minutos en una página de evento, tras renovar la búsqueda y los filtros. Medíamos por separado la confirmación del pago.",
         "color": "blue"
       },
       {
         "category": "DATOS · NEGOCIO",
         "title": "Indicadores para áreas de negocio",
         "subtitle": "Paneles actualizados a diario",
-        "description": "Las solicitudes de informes al equipo técnico cayeron cerca de un 90 %. Comercial y Atención al Cliente pudieron consultar el GMV y las ventas para preparar negociaciones e investigar variaciones.",
+        "description": "−90 % en solicitudes de informes al equipo técnico. Comercial y Atención al Cliente pudieron consultar el GMV y las ventas para preparar negociaciones e investigar variaciones.",
         "color": "green"
       }
     ],
